@@ -4,6 +4,8 @@ A warm-pastel desktop calendar widget for Windows, built with **Tauri 2**
 (Rust shell) + **React / TypeScript** (vanilla Vite frontend). Faithful port
 of the `Calendar Widget Options` reference design.
 
+![Calendar widget screenshot](docs/screenshot.png)
+
 ## Features
 
 - **Three switchable styles** (settings ⚙ → Widget style), persisted:
